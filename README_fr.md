@@ -32,11 +32,15 @@
   </tbody>
 </table>
 
-### Projet annexe
+### Projets annexes
 
 <table>
   <tr>
     <td width="32%"><a href="https://github.com/Yukouf/ClearPods"><strong>ClearPods ↗</strong></a><br><sub>Windows · C# · TypeScript</sub></td>
     <td>Le micro des AirPods et le son stéréo, ensemble sur Windows.<br><sub>Basé sur <a href="https://github.com/FPNDev/wpods">WPods</a>.</sub></td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://github.com/Yukouf/GameAURA"><strong>GameAURA ↗</strong></a><br><sub>Web · JavaScript · CSS</sub></td>
+    <td>Carnet de jeux vidéo : top 10, découverte en glissant, trophées et cartes de personnages à collectionner.</td>
   </tr>
 </table>

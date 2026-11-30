@@ -32,11 +32,15 @@
   </tbody>
 </table>
 
-### Side project
+### Side projects
 
 <table>
   <tr>
     <td width="32%"><a href="https://github.com/Yukouf/ClearPods"><strong>ClearPods ↗</strong></a><br><sub>Windows · C# · TypeScript</sub></td>
     <td>AirPods microphone and stereo sound, together on Windows.<br><sub>Based on <a href="https://github.com/FPNDev/wpods">WPods</a>.</sub></td>
+  </tr>
+  <tr>
+    <td width="32%"><a href="https://github.com/Yukouf/GameAURA"><strong>GameAURA ↗</strong></a><br><sub>Web · JavaScript · CSS</sub></td>
+    <td>Video game journal: top 10, discovery by swiping, trophies and collectible character cards.</td>
   </tr>
 </table>
