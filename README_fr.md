@@ -43,4 +43,8 @@
     <td width="32%"><a href="https://github.com/Yukouf/GameAURA"><strong>GameAURA ↗</strong></a><br><sub>Web · JavaScript · CSS</sub></td>
     <td>Carnet de jeux vidéo : top 10, découverte en glissant, trophées et cartes de personnages à collectionner.</td>
   </tr>
+  <tr>
+    <td width="32%"><a href="https://github.com/Yukouf/Phantom-Range"><strong>Phantom Range ↗</strong></a><br><sub>Kubernetes · Falco · vLLM · Python</sub></td>
+    <td>Une IA attaque un lab Kubernetes, une autre écrit et teste les règles de détection qui manquent. GPU local, sans cloud.</td>
+  </tr>
 </table>

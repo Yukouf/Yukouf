@@ -43,4 +43,8 @@
     <td width="32%"><a href="https://github.com/Yukouf/GameAURA"><strong>GameAURA ↗</strong></a><br><sub>Web · JavaScript · CSS</sub></td>
     <td>Video game journal: top 10, discovery by swiping, trophies and collectible character cards.</td>
   </tr>
+  <tr>
+    <td width="32%"><a href="https://github.com/Yukouf/Phantom-Range"><strong>Phantom Range ↗</strong></a><br><sub>Kubernetes · Falco · vLLM · Python</sub></td>
+    <td>An AI attacks a Kubernetes lab, another AI writes and tests the missing detection rules. Local GPU, no cloud.</td>
+  </tr>
 </table>
