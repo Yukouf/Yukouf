@@ -1,50 +1,50 @@
 <h1 align="center">Youssef Guerniou</h1>
 
 <p align="center">
-  Cybersecurity &nbsp; · &nbsp; Systems &nbsp; · &nbsp; Software development
+  Cybersécurité &nbsp; · &nbsp; Systèmes &nbsp; · &nbsp; Développement
 </p>
 
 <p align="center">
-  <sub>I enjoy understanding, building and improving everyday tools.</sub>
+  <sub>J'aime comprendre, construire et améliorer les outils du quotidien.</sub>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/youssefguerniou">LinkedIn ↗</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong>English</strong> &nbsp;/&nbsp; <a href="README_fr.md">Français</a>
+  <a href="README_en.md">English</a> &nbsp;/&nbsp; <strong>Français</strong>
 </p>
 
 <br>
 
-### Projects
+### Projets
 
 <table>
   <thead>
-    <tr><th align="left" width="32%">Project</th><th align="left">At a glance</th></tr>
+    <tr><th align="left" width="32%">Projet</th><th align="left">En quelques mots</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://github.com/Yukouf/soc-triage-agent"><strong>SOC Triage Agent</strong></a></td><td>Wazuh alert triage with an LLM and human approval.</td></tr>
-    <tr><td><a href="https://github.com/Yukouf/wazuh-cve-alerter-mail"><strong>Wazuh CVE Alerter</strong></a></td><td>Email alerts for critical vulnerabilities.</td></tr>
-    <tr><td><a href="https://github.com/Yukouf/script-wazuh-rapport"><strong>Wazuh Reports</strong></a></td><td>Excel reports with SOC triage.</td></tr>
-    <tr><td><a href="https://github.com/Yukouf/zabbix-auto-report-ai"><strong>Zabbix Auto Report</strong></a></td><td>Weekly monitoring reports in Excel.</td></tr>
-    <tr><td><a href="https://github.com/Yukouf/extension-lvm-ubuntu"><strong>Ubuntu LVM</strong></a></td><td>Extend a volume without downtime.</td></tr>
-    <tr><td><a href="https://github.com/Yukouf/wazuh-guide-fr"><strong>Wazuh Guide</strong></a></td><td>A practical guide in French, with screenshots.</td></tr>
+    <tr><td><a href="https://github.com/Yukouf/soc-triage-agent"><strong>SOC Triage Agent</strong></a></td><td>Tri des alertes Wazuh par LLM et validation humaine.</td></tr>
+    <tr><td><a href="https://github.com/Yukouf/wazuh-cve-alerter-mail"><strong>Wazuh CVE Alerter</strong></a></td><td>Alertes par email sur les vulnérabilités critiques.</td></tr>
+    <tr><td><a href="https://github.com/Yukouf/script-wazuh-rapport"><strong>Rapports Wazuh</strong></a></td><td>Rapports Excel avec tri SOC.</td></tr>
+    <tr><td><a href="https://github.com/Yukouf/zabbix-auto-report-ai"><strong>Zabbix Auto Report</strong></a></td><td>Rapports de supervision hebdomadaires en Excel.</td></tr>
+    <tr><td><a href="https://github.com/Yukouf/extension-lvm-ubuntu"><strong>Ubuntu LVM</strong></a></td><td>Étendre un volume sans interruption.</td></tr>
+    <tr><td><a href="https://github.com/Yukouf/wazuh-guide-fr"><strong>Guide Wazuh</strong></a></td><td>Un guide pratique en français, avec captures.</td></tr>
   </tbody>
 </table>
 
-### Side projects
+### Projets annexes
 
 <table>
   <tr>
     <td width="32%"><a href="https://github.com/Yukouf/ClearPods"><strong>ClearPods ↗</strong></a><br><sub>Windows · C# · TypeScript</sub></td>
-    <td>AirPods microphone and stereo sound, together on Windows.<br><sub>Based on <a href="https://github.com/FPNDev/wpods">WPods</a>.</sub></td>
+    <td>Le micro des AirPods et le son stéréo, ensemble sur Windows.<br><sub>Basé sur <a href="https://github.com/FPNDev/wpods">WPods</a>.</sub></td>
   </tr>
   <tr>
     <td width="32%"><a href="https://github.com/Yukouf/GameAURA"><strong>GameAURA ↗</strong></a><br><sub>Web · JavaScript · CSS</sub></td>
-    <td>Video game journal: top 10, discovery by swiping, trophies and collectible character cards.</td>
+    <td>Carnet de jeux vidéo : top 10, découverte en glissant, trophées et cartes de personnages à collectionner.</td>
   </tr>
   <tr>
     <td width="32%"><a href="https://github.com/Yukouf/Phantom-Range"><strong>Phantom Range ↗</strong></a><br><sub>Kubernetes · Falco · vLLM · Python</sub></td>
-    <td>An AI attacks a Kubernetes lab, another AI writes and tests the missing detection rules. Local GPU, no cloud.</td>
+    <td>Une IA attaque un lab Kubernetes, une autre écrit et teste les règles de détection qui manquent. GPU local, sans cloud.</td>
   </tr>
 </table>
